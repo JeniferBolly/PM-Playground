@@ -2,8 +2,6 @@
 
 Learn and demonstrate how a Project Manager runs an IT project, from charter to closure.
 
-[Drag the demo video here while editing the README]
-
 **Live demo:** https://claude.ai/artifact/GS3L9DzwRFTQgFvUqq3ncd
 **One-pager:** [docs/PM_Playground_One_Pager.pdf](docs/PM_Playground_One_Pager.pdf)
 
@@ -81,12 +79,6 @@ A single-page web app (HTML, CSS and JavaScript) built with an AI assistant (Cla
 - Scope grows fast; a phased plan and change control kept it manageable
 - Explaining a metric matters as much as showing it
 - Testing before release prevents embarrassing demos
-
-## Next steps
-
-- Shared team data instead of per-browser data
-- Import from Jira and Excel
-- More industry-specific playbooks
 
 ## Contact
 
