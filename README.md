@@ -90,4 +90,4 @@ A single-page web app (HTML, CSS and JavaScript) built with an AI assistant (Cla
 
 ## Contact
 
-[Your name] · Project Manager · [your LinkedIn link]
+Jenifer Bolly · Project Manager · https://www.linkedin.com/in/jenifer-bolly-640127209/
