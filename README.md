@@ -6,6 +6,9 @@ PM Playground is an interactive web app that teaches and demonstrates how a Proj
 
 **Live demo:** https://claude.ai/artifact/GS3L9DzwRFTQgFvUqq3ncd
 
+**One-pager:** [docs/About_Me_One_Pager.pdf](docs/About_Me_One_Pager.pdf)
+
+
 ## Why I built it
 
 New and junior PMs are told what to do but rarely shown how the pieces connect: how a charter leads to a plan, how a change request moves the budget, or why a project turns Amber. PM Playground lets you click through a whole project and see the numbers change.
