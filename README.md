@@ -46,6 +46,8 @@ Light and dark mode, responsive layout, undo and redo, and a menu you can custom
 ![Scope Change](screenshots/scope-change.png)
 ![Risks](screenshots/risks.png)
 ![Jena](screenshots/jena.png)
+![Guide](screenshots/guide.png)
+![Dark mode](screenshots/dark-mode.png)
 
 ## How I ran this as a project
 
