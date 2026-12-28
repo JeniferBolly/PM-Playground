@@ -4,7 +4,7 @@ Learn and demonstrate how a Project Manager runs an IT project, from charter to 
 
 PM Playground is an interactive web app that teaches and demonstrates how a Project Manager runs an IT project from start to finish. It covers all 20 core PM responsibilities (initiation to closure) in one place: dashboards, trackers, documents, formulas, checklists and ready-made Word and Excel templates. All project data in it is sample data.
 
-**Live demo:** ..Soon....
+**Live demo:** (https://bucolic-granita-ba61e6.netlify.app)
 
 **One-pager:** [docs/About_Me_One_Pager.pdf](docs/About_Me_One_Pager.pdf)
 
