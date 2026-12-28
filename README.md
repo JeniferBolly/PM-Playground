@@ -5,7 +5,7 @@ Learn and demonstrate how a Project Manager runs an IT project, from charter to 
 [Drag the demo video here while editing the README]
 
 **Live demo:** [your live link]
-**One-pager:** [docs/PM_Playground_One_Pager.pdf](Docs/PM Playground Portfolio One-Pager.pdf)
+**One-pager:** [docs/PM_Playground_One_Pager.pdf](docs/PM_Playground_One_Pager.pdf)
 
 ## Why I built it
 
